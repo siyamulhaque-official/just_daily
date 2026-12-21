@@ -1,15 +1,26 @@
 {
-    "last_updated": "20 Dec 2026, 01:28 PM",
+    "last_updated": "21 Dec 2026, 02:16 PM",
     "articles": [
         {
-            "id": "b8cfdde057ee54b041c317ef32459cd5",
+            "id": "67b217a77e66c4a4db500ae00a4bad1b",
             "source": "The Verge",
             "category": "Tech & Innovation",
-            "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-            "date": "19 Dec 2026, 06:00 PM",
-            "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-            "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&strip=all&crop=0,14.8716671826,100,70.2566656348",
-            "full_text": "<p>With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latestAirPods Pro,Octobuddy’s suction mount, andAmazon’s new Alexa Photo Frame.</p><p>To help you narrow down your options, we’ve rounded up the best deals onVerge-approved gifts, many of which you can still grab ahead of Christmas. We’ve sprinkled in recs for a wide range of budgets and passions, such asNintendo’s latest console,a smart bird feederfor nature lovers, anda crafting machinefor creative types. There are also more practical picks that can make everyday life a little easier or more comfortable, froma self-heating mugto aportable tire inflator.</p><p>Just be sure to double-check the estimated delivery date before placing your order, as shipping times may vary depending on where you live and your preferred shipping method. Also, keep in mind that, in many cases, in-store pickup is also available up until December 25th.</p><h3>Baseus EnerCore CG11 Universal Travel Adapter</h3><h3>The Legend of Zelda: Ocarina of Time</h3><h3>OutIn Fino Portable Electric Coffee Grinder</h3><h3>Nintendo Switch 2 and Nintendo Switch Sports Resort Bundle</h3><h3>Baseus Free2Pull Retractable USB-C Cable 100W</h3><h3>Keychron K2 HE keyboard (Concrete Edition)</h3><h3>Nalgene Narrow Mouth water bottle (16-ounce)</h3><h3>L.L.Bean Kids’ Pathfinder II Rechargeable Beanie</h3><p>Update, December 19th:Updated to reflect current price / availability and several new deals. Ryan Waniata contributed to this post.</p>",
+            "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+            "date": "21 Dec 2026, 02:03 AM",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+            "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "full_text": "<p>Months after OpenAIrevamped security controls on testing AI modelsafter one of its projects hacked Hugging Face and others, the companysaid on Sunday eveningthat another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward commands from its sandboxed testing environment to an internet-connected one, and that several employees interacted with the model's agents via a website, despite the fact that the EIM1 model had not been cleared for internet access.</p><p>What happened next? A team of AI agents tha …</p>",
+            "summary": ""
+        },
+        {
+            "id": "f4cf6fead38e8e3e173cea7289337875",
+            "source": "BBC News",
+            "category": "Global Affairs",
+            "title": "US braces for storm that could bring Christmas travel disruption",
+            "date": "21 Dec 2026, 02:09 AM",
+            "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
+            "full_text": "<p>People in the US travelling over the Christmas holidays could face disruption with a powerful winter storm on the horizon, forecasters warn.</p><p>The system, caused by a meeting of cold Arctic air and warm tropical air, will start rearing its head on Tuesday and is expected to last until Friday, Christmas Day.</p><p>\"This warmth will help foster the severe weather and excessive rainfall threats this upcoming holiday week,\" the National Weather Service (NWS) said in its latest outlook.</p><p>US transportation officials expect this holiday season to be one of the busiest in the last 20 years for air travel and airports are expected to screen about 18 million passengers.</p><p>The storm is expected to begin along the US Gulf coast late on Monday affecting several states in the south including Alabama, Mississippi and Louisiana, BBC Weather reports. Snow is expected in some midwestern states including Kansas, Iowa, Missouri, and Wisconsin.</p><p>Heavy rain is expected in the southeast around Georgia, Florida, and the Carolinas, before strong powerful winds head up north to Washington DC and New York. Wind speeds could reach up to 70mph (112km/h).</p><p>\"Confidence in a widespread significant rainfall event Wednesday to Thursday continues to increase,\" the NWS in South Carolina said. \"Much of southeast Georgia and South Carolina could see [more than] two inches of rainfall, including the potential for some localized flooding\".</p><p>In Alabama, the NWS said \"the potential for severe storms looks to be mainly from Tuesday night into Wednesday, with damaging winds and a few tornadoes possible.\"</p><p>Conditions could snarl busy festive travel, especially in the days leading up to Christmas, and could cause significant disruptions.</p><p>\"The busiest day for air travel this season is anticipated to be December 23,\" US transportation secretary Sean Duffy said late last week, adding that four percent more flights are expected to take off this year compared to last.</p><p>The Transportation Security Administration (TSA), which oversees passenger security at airports, expects to screen 18 million travellers, Duffy said, urging passengers to stay in touch with their airlines for travel advice.</p><p>More than 100 million people are expected to travel by car nationwide, according to American Automobile Association forecasts.</p>",
             "summary": ""
         }
     ]
